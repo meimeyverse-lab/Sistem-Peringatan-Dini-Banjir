@@ -1,0 +1,5 @@
+streamlit
+pyserial
+pandas
+requests
+streamlit-autorefresh
